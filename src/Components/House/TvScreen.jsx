@@ -31,7 +31,7 @@ export default function TvScreen(props) {
 
   const handleClick = () => {
     if (props.opacity > 0.9) {
-      window.open("https://yourwebsite.com", "_blank");
+      window.open("https://home-for-you.vercel.app/", "_blank");
     }
   };
 
